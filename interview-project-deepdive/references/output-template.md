@@ -4,6 +4,8 @@ This reference defines the full workspace structure and the 11 output files used
 
 Use full workspace mode only when the user asks for a complete preparation pack, provides multiple source materials, or needs resume/project analysis plus questions and answers. In quick mode, generate only the requested artifact.
 
+When the user asks for a complete project analysis report, generate optional file `analysis/project-deep-analysis.md` using `references/project-analysis-report.md`. This file is not part of the default 11-file preparation pack unless explicitly requested.
+
 ## Workspace Structure
 
 Use `interview-prep-{yyyyMMdd-HHmm}/` as the workspace folder name.
@@ -46,6 +48,7 @@ Use `YYYY-MM-DD HH:mm` for human-readable timestamps inside files.
 |---|---|
 | Understand candidate positioning | `analysis/resume-analysis.md` |
 | Understand project evidence and risks | `analysis/project-profile.md` |
+| Read the optional complete project report | `analysis/project-deep-analysis.md` |
 | Practice questions without answers | `questions/interview-questions.md` |
 | Study coached answers | `answers/full-q-and-a.md` |
 | Learn technical terms from basics | `answers/glossary.md` |
@@ -155,6 +158,22 @@ Use `YYYY-MM-DD HH:mm` for human-readable timestamps inside files.
 
 - {question tied to a code path, resume bullet, or user statement}
 ```
+
+## Optional: analysis/project-deep-analysis.md
+
+Generate this optional file only when the user asks for a complete project analysis report, project explanation, zero-basics project walkthrough, or learning guide based on a local/GitHub repository.
+
+Use `references/project-analysis-report.md` for the full structure. The report must include:
+
+- Interview-ready project introduction.
+- Project background and goals.
+- Evidence-backed tech stack and architecture.
+- Core module and technology deep dives.
+- Test/runtime results or explicit "not run" notes.
+- Development logic chain.
+- Terms and key concepts explained for zero-basics and normal developer readers.
+- Optional learning links when systematic study is needed.
+- Interview selling points, likely follow-ups, and safe answers.
 
 ## 4. questions/interview-questions.md
 

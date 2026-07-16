@@ -32,7 +32,19 @@ Use this reference when analyzing a local project, cloned repository, GitHub pro
    - Look for unit tests, integration tests, fixtures, CI workflows, lint configs, benchmark files, and documentation examples.
    - If tests are absent, record that as an interview risk and suggest safe wording.
 
-7. **Convert findings into interview evidence**
+7. **Inspect report-level proof**
+   - Compare README claims with code evidence.
+   - Identify runnable commands from manifests, Makefiles, package scripts, test configs, Docker/Compose files, or CI workflows.
+   - Inspect sample data, demo files, screenshots, API examples, notebooks, or seed data when present.
+   - Record whether each claim is proven by source code, tests, documentation, command output, or only inference.
+
+8. **Handle monorepos and multi-project repositories**
+   - Identify each subproject by manifest files, app directories, service names, packages, or deployment units.
+   - Analyze each subproject separately when it has its own stack, entry point, test command, or deployment unit.
+   - Explain the relationship between subprojects with an ASCII flow such as `web -> api -> worker -> database`.
+   - Do not merge unrelated subprojects into one story unless evidence shows they are part of the same system.
+
+9. **Convert findings into interview evidence**
    - Every claim should cite a resume bullet, file path, config key, test name, or user statement.
    - Mark assumptions explicitly.
    - Do not infer personal ownership from repository contents alone.
@@ -90,6 +102,27 @@ Use this reference when analyzing a local project, cloned repository, GitHub pro
 | Strong | Source file path plus function/module, test, config, or resume bullet | Use directly in questions and answers. |
 | Medium | Manifest dependency, directory naming, README claim, or user statement | Use with cautious wording. |
 | Weak | File extension pattern or inferred architecture | Mark as assumption and ask for confirmation if important. |
+
+## Test Result Rules
+
+- If a test/build/lint command is actually run, cite the command and summarize the observed result.
+- If a command is not run, do not claim it passed. Explain why it was not run and provide the suggested command.
+- If CI exists, summarize what it checks, but do not claim the latest CI passed unless evidence is available.
+- If tests are absent, mark this as a quality risk and suggest practical tests the candidate could add.
+- If running a command requires secrets, paid services, production access, or destructive setup, do not run it; document the constraint.
+
+## Report-Level Analysis Checklist
+
+Use this checklist before writing a complete project analysis report:
+
+- Project purpose is stated in interview-ready language.
+- Tech stack is supported by manifests or source files.
+- Architecture is tied to entry points, routes, modules, data models, and deployment/config files.
+- Core technologies are explained with project-specific evidence and underlying principles.
+- Test results are actual observed results, repository evidence, or clearly marked as not run.
+- Development logic chain explains requirement -> design -> implementation -> testing -> deployment/review.
+- Key terms are explained for zero-basics and normal developer readers.
+- Learning links, if searched, are marked as external learning resources rather than project evidence.
 
 ## Output Rules
 

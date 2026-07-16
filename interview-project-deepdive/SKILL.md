@@ -1,6 +1,6 @@
 ---
 name: interview-project-deepdive
-description: Prepare candidates for technical interviews by analyzing resumes, GitHub repositories, local projects, or project descriptions; generate project deep-dive questions, STAR-T answers, zero-basics explanations, review notes, and optional mock interviews. Use when the user asks for interview preparation, mock interviews, resume analysis, project deep dives, GitHub/project interview questions, Chinese technical interview coaching, or project-based interview question generation.
+description: Prepare candidates for technical interviews by analyzing resumes, GitHub repositories, local projects, or project descriptions; generate project deep-dive questions, complete project analysis reports, STAR-T answers, zero-basics explanations, review notes, and optional mock interviews. Use when the user asks for interview preparation, mock interviews, resume analysis, project deep dives, full project analysis reports, local/GitHub project explanation, zero-basics project learning, GitHub/project interview questions, Chinese technical interview coaching, or project-based interview question generation.
 ---
 
 # Interview Project Deepdive
@@ -31,25 +31,31 @@ Keep the two roles separate. Ask and pressure-test in interviewer mode; explain 
    - Record concrete evidence such as file paths, resume bullets, or user-provided claims.
    - Read `references/source-inspection.md` for project scanning checklists, stack-specific signals, and evidence rules.
 
-4. **Generate interview questions**
+4. **Generate a standalone project deep-analysis report when requested**
+   - Use this mode when the user asks to read a local/GitHub project, explain a project from zero basics, generate a complete detailed analysis report, or produce project learning material.
+   - Generate `project-deep-analysis.md` only; do not create the full interview workspace unless the user also asks for the complete preparation pack.
+   - Start with a short interview-ready project introduction, then analyze architecture, modules, core technologies, tests/results, development logic chain, terms, prerequisites, learning paths, and likely interview follow-ups.
+   - Read `references/project-analysis-report.md` for the required report structure and web-link policy.
+
+5. **Generate interview questions**
    - Use interviewer mode.
    - Build questions from real evidence, not generic textbook prompts.
    - Tag each question with category, priority, difficulty, company style, interview round, evidence source, and likely follow-ups.
    - Read `references/interview-taxonomy.md` when choosing category weights or company-style differences.
 
-5. **Generate coached answers**
+6. **Generate coached answers**
    - Use mentor mode.
    - For each high-priority question, write a STAR-T answer: Situation, Task, Action, Result, Technical depth.
    - Add zero-basics cards for terms the candidate may not fully understand.
    - Add logic chains that show how to move from project facts to deeper principles.
    - Read `references/star-template.md` for answer, glossary, and logic-chain templates.
 
-6. **Deliver static preparation pack**
+7. **Deliver static preparation pack**
    - Generate the files described in `references/output-template.md`.
    - Include quick-review cards and a one-page cheat sheet.
    - Pause after delivery and ask whether the user wants revisions, focused drilling, or a mock interview.
 
-7. **Run mock interview only after explicit confirmation**
+8. **Run mock interview only after explicit confirmation**
    - Start only when the user says they want a mock interview.
    - Configure round type, company style, duration, pressure level, and whether mentor comments appear after each question or only at the end.
    - Log questions, answers, follow-ups, and feedback in `simulation/mock-interview-log.md`.
@@ -84,6 +90,7 @@ Read references only when needed:
 
 - `references/interview-taxonomy.md`: read when selecting question categories, adaptive weights, company-style differences, or domain topic maps.
 - `references/source-inspection.md`: read when analyzing a local project, cloned repository, GitHub project, or code-derived interview evidence.
+- `references/project-analysis-report.md`: read when generating a standalone complete project analysis report, zero-basics project explanation, learning path, or project-focused study links.
 - `references/star-template.md`: read when writing STAR-T answers, zero-basics glossary cards, logic chains, safe ownership phrasing, or scoring feedback.
 - `references/output-template.md`: read when creating a full workspace, generating static preparation files, or checking output file structure.
 - `references/mock-interview-rubric.md`: read when running mock interviews, assigning scores, comparing company styles, or writing evaluation reports.

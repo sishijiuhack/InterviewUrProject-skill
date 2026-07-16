@@ -12,6 +12,7 @@ interview-project-deepdive/
 `-- references/
     +-- interview-taxonomy.md
     +-- source-inspection.md
+    +-- project-analysis-report.md
     +-- star-template.md
     +-- output-template.md
     `-- mock-interview-rubric.md

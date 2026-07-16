@@ -1,0 +1,3 @@
+display_name: Interview Project Deepdive
+short_description: Turn resumes and projects into interview questions, answers, review packs, and mock interviews.
+default_prompt: 帮我根据简历和项目准备技术面试，生成项目深挖问题、答案和复习材料。

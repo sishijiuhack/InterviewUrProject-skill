@@ -204,6 +204,14 @@ Only include links that were requested or needed for systematic learning. Clearl
 
 - {selling point with evidence}
 
+### Resume Backflow Signals
+
+| Signal | Resume action | Evidence | Risk |
+|---|---|---|---|
+| {strong project highlight} | {promote into resume bullet} | {source} | {risk} |
+| {technical uncertainty} | {soften/remove/study first} | {source} | {risk} |
+| {unsupported claim} | {do not use in resume yet} | {source} | {risk} |
+
 ### High-Frequency Questions
 
 | Question | What the interviewer tests | Answer direction | Evidence |
@@ -226,4 +234,5 @@ Before delivering the report, verify:
 - Every important term is explained for zero-basics and developer readers.
 - Tests/results are not invented.
 - Learning links are clearly separated from project evidence.
+- Strong project highlights and weak/unsafe claims are marked for possible resume review.
 - The report does not create the full interview workspace unless requested.

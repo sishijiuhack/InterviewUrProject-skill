@@ -6,6 +6,8 @@ Use full workspace mode only when the user asks for a complete preparation pack,
 
 When the user asks for a complete project analysis report, generate optional file `analysis/project-deep-analysis.md` using `references/project-analysis-report.md`. This file is not part of the default 11-file preparation pack unless explicitly requested.
 
+When the user asks for resume review, resume polishing, resume rewriting, pass-rate improvement, or resume updates based on project/mock-interview evidence, generate optional files under `review/` using `references/resume-review.md`. These files are not part of the default 11-file preparation pack unless explicitly requested.
+
 ## Workspace Structure
 
 Use `interview-prep-{yyyyMMdd-HHmm}/` as the workspace folder name.
@@ -55,6 +57,9 @@ Use `YYYY-MM-DD HH:mm` for human-readable timestamps inside files.
 | Connect project facts to principles | `answers/logic-chains.md` |
 | Review before interview | `review/quick-review-cards.md` |
 | Use a one-page checklist | `review/cheat-sheet.md` |
+| Review and rewrite the resume | `review/resume-review.md` |
+| Use big-tech resume rewrite text | `review/resume-rewrite-bigtech.md` |
+| Use state-owned resume rewrite text | `review/resume-rewrite-state-owned.md` |
 | Review mock interview history | `simulation/mock-interview-log.md` |
 | Review mock interview evaluation | `simulation/evaluation-report.md` |
 
@@ -174,6 +179,64 @@ Use `references/project-analysis-report.md` for the full structure. The report m
 - Terms and key concepts explained for zero-basics and normal developer readers.
 - Optional learning links when systematic study is needed.
 - Interview selling points, likely follow-ups, and safe answers.
+
+## Optional: review/resume-review.md
+
+Generate this optional file only when the user asks for resume review, resume editing, resume polishing, pass-rate improvement, or resume changes based on project/mock-interview evidence.
+
+Use `references/resume-review.md` for the full structure. The review must include:
+
+- Overall resume diagnosis.
+- Big-tech screening risks and fixes.
+- State-owned/structured-company screening risks and fixes.
+- Project experience line-by-line review.
+- Skill stack and role match review.
+- Education, internship, competition, certificate, and award review.
+- Evidence-backed rewrite candidates.
+- Resume and interview consistency check.
+- Mock-interview weakness to resume-fix mapping.
+
+## Optional: review/resume-rewrite-bigtech.md
+
+Generate this optional file when the user wants directly replaceable big-tech resume text.
+
+```markdown
+# Big-Tech Resume Rewrite
+
+> Generated at: {YYYY-MM-DD HH:mm}
+> Evidence rule: no unsupported metrics, awards, ownership, or project claims.
+
+## Replacement Text
+
+{directly replaceable resume sections or bullets}
+
+## Evidence and Risk Map
+
+| Bullet | Evidence source | Risk level | Interview follow-up to prepare |
+|---|---|---|---|
+| {bullet} | {source} | {low/medium/high} | {question} |
+```
+
+## Optional: review/resume-rewrite-state-owned.md
+
+Generate this optional file when the user wants directly replaceable state-owned/structured-company resume text.
+
+```markdown
+# State-Owned / Structured-Company Resume Rewrite
+
+> Generated at: {YYYY-MM-DD HH:mm}
+> Evidence rule: no unsupported metrics, awards, ownership, or project claims.
+
+## Replacement Text
+
+{directly replaceable resume sections or bullets}
+
+## Evidence and Risk Map
+
+| Bullet | Evidence source | Risk level | Interview follow-up to prepare |
+|---|---|---|---|
+| {bullet} | {source} | {low/medium/high} | {question} |
+```
 
 ## 4. questions/interview-questions.md
 

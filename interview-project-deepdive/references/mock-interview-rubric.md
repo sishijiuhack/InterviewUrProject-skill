@@ -88,6 +88,19 @@ Use this structure for final evaluation:
 - Do not let one excellent answer hide repeated weak fundamentals.
 - Do not let one missed expert-level follow-up dominate an otherwise strong interview.
 
+## Resume Backflow Signals
+
+Use these signals when the user later asks to revise the resume.
+
+| Mock interview signal | Resume action |
+|---|---|
+| Candidate cannot explain a resume claim | Soften, remove, or mark the claim as learn-first. |
+| Candidate cannot cite project evidence | Rewrite the bullet around verified contribution only. |
+| Candidate gives a strong project answer | Consider strengthening the related resume bullet. |
+| Candidate invents or guesses metrics | Remove metrics or replace with a measurement plan. |
+| Candidate handles follow-ups well | Keep or elevate the claim as an interview selling point. |
+| Candidate struggles with fundamentals behind a skill | Move the skill from core/strong to familiar, or add study action before keeping it. |
+
 ## Follow-Up Strategy by Score
 
 | Current answer quality | Next interviewer move |

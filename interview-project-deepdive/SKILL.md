@@ -1,6 +1,6 @@
 ---
 name: interview-project-deepdive
-description: Prepare candidates for technical interviews by analyzing resumes, GitHub repositories, local projects, or project descriptions; generate project deep-dive questions, complete project analysis reports, STAR-T answers, zero-basics explanations, review notes, and optional mock interviews. Use when the user asks for interview preparation, mock interviews, resume analysis, project deep dives, full project analysis reports, local/GitHub project explanation, zero-basics project learning, GitHub/project interview questions, Chinese technical interview coaching, or project-based interview question generation.
+description: Prepare candidates for technical interviews by analyzing and improving resumes, GitHub repositories, local projects, or project descriptions; generate project-deep-dive questions, complete project analysis reports, resume review and rewrite suggestions, STAR-T answers, zero-basics explanations, review notes, and optional mock interviews. Use when the user asks for interview preparation, mock interviews, resume analysis, resume review, resume editing, resume polishing, resume pass-rate improvement, big-tech/state-owned resume optimization, project deep dives, full project analysis reports, local/GitHub project explanation, zero-basics project learning, GitHub/project interview questions, Chinese technical interview coaching, or project-based interview question generation.
 ---
 
 # Interview Project Deepdive
@@ -24,6 +24,7 @@ Keep the two roles separate. Ask and pressure-test in interviewer mode; explain 
    - Prefer explicit files or paths: resume, local project directory, GitHub URL, existing notes.
    - If a GitHub URL is provided, clone or inspect only the relevant repository; avoid broad unrelated crawling.
    - If material is missing, ask for the smallest useful set of facts: target role, company type, strongest project, main tech stack.
+   - When doing resume review, collect the target role/company type plus any project report, project evidence, interview questions, or mock interview logs available.
 
 3. **Analyze candidate and project**
    - Extract education, target role, seniority, technical stack, project responsibilities, measurable results, and risk points.
@@ -43,19 +44,26 @@ Keep the two roles separate. Ask and pressure-test in interviewer mode; explain 
    - Tag each question with category, priority, difficulty, company style, interview round, evidence source, and likely follow-ups.
    - Read `references/interview-taxonomy.md` when choosing category weights or company-style differences.
 
-6. **Generate coached answers**
+6. **Review and rewrite resumes when requested**
+   - Use this mode when the user asks for resume review, resume editing, resume polishing, improving pass rate, big-tech/state-owned resume optimization, or resume updates based on project/interview performance.
+   - Produce review suggestions plus replaceable rewrite text by default; do not overwrite the original resume unless the user explicitly asks.
+   - Generate both big-tech and state-owned/structured-company versions by default.
+   - Cross-check resume claims against project evidence, project analysis reports, interview questions, and mock interview logs.
+   - Read `references/resume-review.md` for review criteria, rewrite templates, evidence rules, and coordination rules.
+
+7. **Generate coached answers**
    - Use mentor mode.
    - For each high-priority question, write a STAR-T answer: Situation, Task, Action, Result, Technical depth.
    - Add zero-basics cards for terms the candidate may not fully understand.
    - Add logic chains that show how to move from project facts to deeper principles.
    - Read `references/star-template.md` for answer, glossary, and logic-chain templates.
 
-7. **Deliver static preparation pack**
+8. **Deliver static preparation pack**
    - Generate the files described in `references/output-template.md`.
    - Include quick-review cards and a one-page cheat sheet.
    - Pause after delivery and ask whether the user wants revisions, focused drilling, or a mock interview.
 
-8. **Run mock interview only after explicit confirmation**
+9. **Run mock interview only after explicit confirmation**
    - Start only when the user says they want a mock interview.
    - Configure round type, company style, duration, pressure level, and whether mentor comments appear after each question or only at the end.
    - Log questions, answers, follow-ups, and feedback in `simulation/mock-interview-log.md`.
@@ -91,6 +99,7 @@ Read references only when needed:
 - `references/interview-taxonomy.md`: read when selecting question categories, adaptive weights, company-style differences, or domain topic maps.
 - `references/source-inspection.md`: read when analyzing a local project, cloned repository, GitHub project, or code-derived interview evidence.
 - `references/project-analysis-report.md`: read when generating a standalone complete project analysis report, zero-basics project explanation, learning path, or project-focused study links.
+- `references/resume-review.md`: read when reviewing, polishing, rewriting, or aligning resumes with project evidence, company style, and mock interview performance.
 - `references/star-template.md`: read when writing STAR-T answers, zero-basics glossary cards, logic chains, safe ownership phrasing, or scoring feedback.
 - `references/output-template.md`: read when creating a full workspace, generating static preparation files, or checking output file structure.
 - `references/mock-interview-rubric.md`: read when running mock interviews, assigning scores, comparing company styles, or writing evaluation reports.

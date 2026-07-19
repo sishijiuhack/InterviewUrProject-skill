@@ -13,6 +13,7 @@ interview-project-deepdive/
     +-- interview-taxonomy.md
     +-- source-inspection.md
     +-- project-analysis-report.md
+    +-- resume-review.md
     +-- star-template.md
     +-- output-template.md
     `-- mock-interview-rubric.md

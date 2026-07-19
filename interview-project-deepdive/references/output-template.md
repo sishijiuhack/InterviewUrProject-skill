@@ -6,7 +6,7 @@ Use full workspace mode only when the user asks for a complete preparation pack,
 
 When the user asks for a complete project analysis report, generate optional file `analysis/project-deep-analysis.md` using `references/project-analysis-report.md`. This file is not part of the default 11-file preparation pack unless explicitly requested.
 
-When the user asks for resume review, resume polishing, resume rewriting, pass-rate improvement, or resume updates based on project/mock-interview evidence, generate optional files under `review/` using `references/resume-review.md`. These files are not part of the default 11-file preparation pack unless explicitly requested.
+When the user asks for resume review, resume polishing, resume rewriting, pass-rate improvement, JD/target-role matching, or resume updates based on project/mock-interview evidence, generate optional files under `review/` using `references/resume-review.md`. These files are not part of the default 11-file preparation pack unless explicitly requested.
 
 ## Workspace Structure
 
@@ -187,6 +187,7 @@ Generate this optional file only when the user asks for resume review, resume ed
 Use `references/resume-review.md` for the full structure. The review must include:
 
 - Overall resume diagnosis.
+- Optional target role/JD match analysis.
 - Big-tech screening risks and fixes.
 - State-owned/structured-company screening risks and fixes.
 - Project experience line-by-line review.

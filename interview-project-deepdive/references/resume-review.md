@@ -1,11 +1,12 @@
 # Resume Review and Coordinated Rewrite
 
-Use this reference when the user asks for resume review, resume editing, resume polishing, improving resume pass rate, big-tech resume optimization, state-owned/structured-company resume optimization, or resume changes based on project analysis and mock interview performance.
+Use this reference when the user asks for resume review, resume editing, resume polishing, improving resume pass rate, target role/JD resume matching, big-tech resume optimization, state-owned/structured-company resume optimization, or resume changes based on project analysis and mock interview performance.
 
 ## Default Behavior
 
 - Output review suggestions plus directly replaceable rewrite text.
 - Generate both a big-tech version and a state-owned/structured-company version unless the user requests only one.
+- If the user provides a target role or JD, optimize against it. If no JD is provided, use the target role and company style as the matching standard.
 - Do not overwrite the user's original resume file unless the user explicitly asks for a new file or replacement.
 - Use project evidence, project analysis reports, interview questions, and mock interview logs to keep resume claims and interview answers consistent.
 - Do not invent projects, metrics, awards, papers, internships, employment, personal contribution, user scale, or production results.
@@ -16,11 +17,12 @@ Prefer evidence in this order:
 
 1. Original resume text or file.
 2. User-stated target role and company type.
-3. Project source evidence from repository inspection.
-4. `project-deep-analysis.md` or project analysis notes.
-5. Interview questions and coached answers.
-6. Mock interview logs and evaluation reports.
-7. User-provided clarifications.
+3. Target job description (JD), job posting, or recruiter requirements.
+4. Project source evidence from repository inspection.
+5. `project-deep-analysis.md` or project analysis notes.
+6. Interview questions and coached answers.
+7. Mock interview logs and evaluation reports.
+8. User-provided clarifications.
 
 If evidence is weak, mark the rewrite as "needs evidence" or lower the claim strength.
 
@@ -41,6 +43,7 @@ In quick mode, output the same sections directly in the response without creatin
 
 > Generated at: {YYYY-MM-DD HH:mm}
 > Target role: {role}
+> Target JD: {provided / not provided}
 > Output mode: suggestions plus replaceable rewrite text
 > Target versions: big tech and state-owned/structured company
 
@@ -55,8 +58,33 @@ In quick mode, output the same sections directly in the response without creatin
 | Authenticity/ownership | {strong/medium/weak} | {source} | {risk} | {fix} |
 | Big-tech pass rate | {strong/medium/weak} | {source} | {risk} | {fix} |
 | State-owned pass rate | {strong/medium/weak} | {source} | {risk} | {fix} |
+| JD match | {strong/medium/weak/not provided} | {source} | {risk} | {fix} |
 
-## 2. Big-Tech Screening Risks and Fixes
+## 2. Target Role / JD Match
+
+Use this section only when the user provides a target role, JD, job posting, or recruiter requirements.
+
+### JD Signal Extraction
+
+| JD requirement | Type | Resume evidence | Match level | Rewrite action |
+|---|---|---|---|---|
+| {requirement} | {must-have / nice-to-have / hidden signal} | {resume/project evidence} | {strong/medium/weak/missing} | {emphasize/add evidence/soften/do not claim} |
+
+### Keyword and Screening Alignment
+
+| Keyword or phrase | Source in JD | Should appear in resume? | Safe wording |
+|---|---|---|---|
+| {keyword} | {JD section} | {yes/no/only if evidenced} | {wording} |
+
+### JD-Based Rewrite Priorities
+
+1. {highest priority change}
+2. {second priority change}
+3. {third priority change}
+
+If a JD requirement is not supported by evidence, do not invent it. Mark it as a learning gap or ask the user for proof.
+
+## 3. Big-Tech Screening Risks and Fixes
 
 Big-tech resumes should emphasize technical depth, ownership, metrics, complex problems, trade-offs, system thinking, performance, reliability, and clear impact.
 
@@ -64,7 +92,7 @@ Big-tech resumes should emphasize technical depth, ownership, metrics, complex p
 |---|---|---|---|
 | {issue} | {risk} | {source} | {fix} |
 
-## 3. State-Owned / Structured-Company Screening Risks and Fixes
+## 4. State-Owned / Structured-Company Screening Risks and Fixes
 
 State-owned or structured-company resumes should emphasize education fit, fundamentals, stability, reliability, process, teamwork, certifications, competitions, awards, communication, and steady delivery.
 
@@ -72,7 +100,7 @@ State-owned or structured-company resumes should emphasize education fit, fundam
 |---|---|---|---|
 | {issue} | {risk} | {source} | {fix} |
 
-## 4. Project Experience Line-by-Line Review
+## 5. Project Experience Line-by-Line Review
 
 Repeat for each project.
 
@@ -89,13 +117,13 @@ Repeat for each project.
 | Big tech | {bullet} | {project path/report/user statement} | {low/medium/high} |
 | State-owned | {bullet} | {project path/report/user statement} | {low/medium/high} |
 
-## 5. Skill Stack and Role Match Review
+## 6. Skill Stack and Role Match Review
 
-| Skill | Current wording | Evidence | Recommended placement | Risk |
-|---|---|---|---|---|
-| {skill} | {wording} | {source} | {core skill / familiar / remove / learn first} | {risk} |
+| Skill | Current wording | Evidence | JD/role relevance | Recommended placement | Risk |
+|---|---|---|---|---|---|
+| {skill} | {wording} | {source} | {high/medium/low/not provided} | {core skill / familiar / remove / learn first} | {risk} |
 
-## 6. Education, Internship, Competitions, Certificates, Awards
+## 7. Education, Internship, Competitions, Certificates, Awards
 
 | Section | Current issue | Big-tech advice | State-owned advice | Evidence requirement |
 |---|---|---|---|---|
@@ -103,7 +131,7 @@ Repeat for each project.
 | Internship | {issue} | {advice} | {advice} | {needed evidence} |
 | Competitions/certificates/awards | {issue} | {advice} | {advice} | {needed evidence} |
 
-## 7. Evidence-Based Rewrite Draft
+## 8. Evidence-Based Rewrite Draft
 
 ### Big-Tech Version
 
@@ -113,25 +141,25 @@ Repeat for each project.
 
 {Rewrite core resume sections or bullets. Focus on fundamentals, stability, process, teamwork, reliability, and fit.}
 
-## 8. Big-Tech Replaceable Text
+## 9. Big-Tech Replaceable Text
 
 ```markdown
 {directly replaceable resume text}
 ```
 
-## 9. State-Owned / Structured-Company Replaceable Text
+## 10. State-Owned / Structured-Company Replaceable Text
 
 ```markdown
 {directly replaceable resume text}
 ```
 
-## 10. Resume and Interview Consistency Check
+## 11. Resume and Interview Consistency Check
 
 | Resume claim | Likely interview follow-up | Can the candidate answer? | Fix |
 |---|---|---|---|
 | {claim} | {follow-up} | {yes/no/unknown} | {keep/soften/remove/study first} |
 
-## 11. Fixes Based on Mock Interview Performance
+## 12. Fixes Based on Mock Interview Performance
 
 | Mock interview weakness | Resume impact | Recommended resume change | Study/practice action |
 |---|---|---|---|
@@ -139,6 +167,17 @@ Repeat for each project.
 ```
 
 ## Rewrite Rules
+
+### JD-Based Rewrite
+
+When a JD is provided:
+
+- Extract must-have requirements before rewriting.
+- Mirror JD keywords only when the resume/project evidence supports them.
+- Move the strongest matching evidence into the top half of the resume.
+- Convert broad skills into JD-relevant bullets.
+- Mark missing requirements as learning gaps, not fake experience.
+- Preserve company-style differences after JD matching: big-tech still emphasizes depth; state-owned/structured-company still emphasizes stability, process, fit, and fundamentals.
 
 ### Big-Tech Version
 
@@ -189,6 +228,7 @@ Avoid:
 ## Evidence and Safety Rules
 
 - Use "strong evidence" when supported by code path, project report, test result, resume fact, or user statement.
+- Use "JD match" only when a requirement appears in the job description or target role requirements.
 - Use "needs evidence" when a bullet would be good but the current materials do not prove it.
 - Use "soften" when a claim is true but hard to defend in interviews.
 - Use "remove" when the claim is unsupported or likely to trigger questions the candidate cannot answer.
@@ -212,6 +252,7 @@ Avoid:
 Before delivering resume review:
 
 - Both big-tech and state-owned versions are present unless the user requested one style.
+- If a JD was provided, must-have requirements, keywords, gaps, and rewrite priorities are present.
 - Each rewrite has evidence source and risk level.
 - Original problems are explained before rewrite text.
 - No unsupported achievements, metrics, awards, or ownership were added.

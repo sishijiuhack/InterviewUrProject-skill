@@ -13,6 +13,27 @@ Use this reference when running mock interviews, assigning scores, writing feedb
 | Communication | Structure, clarity, pacing, and interviewer interaction | Answers directly, uses STAR-T, clarifies assumptions | Long setup, no conclusion, misses the question |
 | Authenticity / ownership | Truthful scope of work and evidence-backed claims | Separates team work from personal contribution | Overclaims, invents metrics, blames teammates |
 
+## Fundamentals / Bagu-Style Drills
+
+Use `references/fundamentals-qa.md` when a mock interview includes technical fundamentals, bagu-style questions, common basics, 408-style basics, or variants.
+
+Evaluate fundamentals answers on:
+
+| Dimension | Strong signals | Risk signals |
+|---|---|---|
+| Concept accuracy | Defines the term correctly and avoids common confusion | Gives a memorized but wrong or incomplete definition |
+| Mechanism depth | Explains how it works internally at an appropriate level | Only names tools or keywords |
+| Project connection | Connects the concept to a verified project use or says it is role/JD-based | Pretends the project used it without evidence |
+| Edge cases | Mentions failure modes, concurrency, scale, security, or invalid input when relevant | Cannot handle simple variants |
+| Safe uncertainty | Admits uncertainty and gives a verification or study path | Guesses confidently or fabricates details |
+
+Follow-up strategy:
+
+- Strong answer: ask internals, trade-offs, source/framework mechanism, or production failure.
+- Medium answer: ask for a project example or comparison with an alternative.
+- Weak answer: narrow to a definition, then record the topic as a study gap.
+- Unsupported resume skill: mark it for resume review as `soften`, `move to familiar`, `remove`, or `learn first`.
+
 ## Per-Question Score: 1-5
 
 | Score | Meaning | Description |
@@ -100,6 +121,7 @@ Use these signals when the user later asks to revise the resume.
 | Candidate invents or guesses metrics | Remove metrics or replace with a measurement plan. |
 | Candidate handles follow-ups well | Keep or elevate the claim as an interview selling point. |
 | Candidate struggles with fundamentals behind a skill | Move the skill from core/strong to familiar, or add study action before keeping it. |
+| Candidate cannot answer bagu-style questions for a resume skill | Soften the skill claim, prepare fundamentals answers, or remove the skill until studied. |
 
 ## Follow-Up Strategy by Score
 

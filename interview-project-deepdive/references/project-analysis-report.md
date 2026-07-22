@@ -218,6 +218,12 @@ Only include links that were requested or needed for systematic learning. Clearl
 |---|---|---|---|
 | {question} | {test point} | {answer frame} | {source} |
 
+### Fundamentals / Bagu-Style Backflow
+
+| Core technology | Fundamentals questions to prepare | Project evidence | Resume risk |
+|---|---|---|---|
+| {technology} | {definition/principle/project-use/failure-mode variants} | {source} | {keep/soften/learn first} |
+
 ### Risks and Safe Answers
 
 | Risk | Why it matters | Safe answer |
@@ -235,4 +241,5 @@ Before delivering the report, verify:
 - Tests/results are not invented.
 - Learning links are clearly separated from project evidence.
 - Strong project highlights and weak/unsafe claims are marked for possible resume review.
+- Core technologies can be converted into fundamentals or bagu-style Q&A when requested.
 - The report does not create the full interview workspace unless requested.

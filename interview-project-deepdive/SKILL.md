@@ -1,6 +1,6 @@
 ---
 name: interview-project-deepdive
-description: Prepare candidates for technical interviews by analyzing and improving resumes, job descriptions, GitHub repositories, local projects, or project descriptions; generate project-deep-dive questions, complete project analysis reports, JD-targeted resume review and rewrite suggestions, STAR-T answers, zero-basics explanations, review notes, and optional mock interviews. Use when the user asks for interview preparation, mock interviews, resume analysis, resume review, resume editing, resume polishing, resume pass-rate improvement, job/JD-based resume optimization, big-tech/state-owned resume optimization, project deep dives, full project analysis reports, local/GitHub project explanation, zero-basics project learning, GitHub/project interview questions, Chinese technical interview coaching, or project-based interview question generation.
+description: Prepare candidates for technical interviews by analyzing and improving resumes, job descriptions, GitHub repositories, local projects, or project descriptions; generate project-deep-dive questions, complete project analysis reports, JD-targeted resume rewrites, STAR-T answers, zero-basics explanations, technical fundamentals or bagu-style Q&A, review notes, and optional mock interviews. Use for interview preparation, mock interviews, resume review/editing/polishing, pass-rate improvement, JD-based resume optimization, big-tech/state-owned optimization, project deep dives, local/GitHub project explanation, zero-basics project learning, GitHub/project interview questions, Chinese technical interview coaching, technical fundamentals questions, bagu-style interview questions, common CS basics, 408-style basics, fundamentals answers, or follow-up variants.
 ---
 
 # Interview Project Deepdive
@@ -44,7 +44,14 @@ Keep the two roles separate. Ask and pressure-test in interviewer mode; explain 
    - Tag each question with category, priority, difficulty, company style, interview round, evidence source, and likely follow-ups.
    - Read `references/interview-taxonomy.md` when choosing category weights or company-style differences.
 
-6. **Review and rewrite resumes when requested**
+6. **Generate fundamentals Q&A when requested**
+   - Use this mode when the user asks for technical fundamentals questions, bagu-style questions, common basics, 408-style basics, answers, or variants based on a resume, project, JD, or mock interview gaps.
+   - Generate at least 10 questions with answers; expand beyond 10 when the resume/project/JD exposes more core technologies.
+   - In quick mode, output only fundamentals questions and answers. In full workspace mode, add the optional fundamentals files without replacing project questions or STAR-T answers.
+   - During mock interviews, mix fundamentals questions and variants only when the user asks for fundamentals coverage or the target style makes fundamentals important.
+   - Read `references/fundamentals-qa.md` before generating fundamentals Q&A, answer keys, or mock-interview variants.
+
+7. **Review and rewrite resumes when requested**
    - Use this mode when the user asks for resume review, resume editing, resume polishing, improving pass rate, job/JD-based resume optimization, big-tech/state-owned resume optimization, or resume updates based on project/interview performance.
    - Produce review suggestions plus replaceable rewrite text by default; do not overwrite the original resume unless the user explicitly asks.
    - Generate both big-tech and state-owned/structured-company versions by default.
@@ -52,21 +59,21 @@ Keep the two roles separate. Ask and pressure-test in interviewer mode; explain 
    - Cross-check resume claims against the JD, project evidence, project analysis reports, interview questions, and mock interview logs.
    - Read `references/resume-review.md` for review criteria, rewrite templates, evidence rules, and coordination rules.
 
-7. **Generate coached answers**
+8. **Generate coached answers**
    - Use mentor mode.
    - For each high-priority question, write a STAR-T answer: Situation, Task, Action, Result, Technical depth.
    - Add zero-basics cards for terms the candidate may not fully understand.
    - Add logic chains that show how to move from project facts to deeper principles.
    - Read `references/star-template.md` for answer, glossary, and logic-chain templates.
 
-8. **Deliver static preparation pack**
+9. **Deliver static preparation pack**
    - Generate the files described in `references/output-template.md`.
    - Include quick-review cards and a one-page cheat sheet.
    - Pause after delivery and ask whether the user wants revisions, focused drilling, or a mock interview.
 
-9. **Run mock interview only after explicit confirmation**
+10. **Run mock interview only after explicit confirmation**
    - Start only when the user says they want a mock interview.
-   - Configure round type, company style, duration, pressure level, and whether mentor comments appear after each question or only at the end.
+   - Configure round type, company style, duration, pressure level, fundamentals/variant coverage, and whether mentor comments appear after each question or only at the end.
    - Log questions, answers, follow-ups, and feedback in `simulation/mock-interview-log.md`.
    - End with `simulation/evaluation-report.md`.
    - Read `references/mock-interview-rubric.md` before scoring or writing evaluation reports.
@@ -83,6 +90,7 @@ Keep the two roles separate. Ask and pressure-test in interviewer mode; explain 
   - Campus/new grad: more CS fundamentals and project ownership.
   - Experienced candidate: more project depth, architecture, impact, and trade-offs.
   - Security/AI/front-end/back-end: raise domain-specific depth.
+- For fundamentals or bagu-style questions, map each question to a resume skill, project technology, JD requirement, or mock-interview weakness; do not generate unrelated textbook lists.
 
 ## Answer Standards
 
@@ -101,6 +109,7 @@ Read references only when needed:
 - `references/source-inspection.md`: read when analyzing a local project, cloned repository, GitHub project, or code-derived interview evidence.
 - `references/project-analysis-report.md`: read when generating a standalone complete project analysis report, zero-basics project explanation, learning path, or project-focused study links.
 - `references/resume-review.md`: read when reviewing, polishing, rewriting, or aligning resumes with a target role/JD, project evidence, company style, and mock interview performance.
+- `references/fundamentals-qa.md`: read when generating technical fundamentals or bagu-style questions, answer keys, variants, or mock-interview fundamentals drills.
 - `references/star-template.md`: read when writing STAR-T answers, zero-basics glossary cards, logic chains, safe ownership phrasing, or scoring feedback.
 - `references/output-template.md`: read when creating a full workspace, generating static preparation files, or checking output file structure.
 - `references/mock-interview-rubric.md`: read when running mock interviews, assigning scores, comparing company styles, or writing evaluation reports.

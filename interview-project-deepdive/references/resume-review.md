@@ -246,6 +246,9 @@ Avoid:
   - Strong answer in mock interview: consider strengthening that bullet.
 - Check that every resume bullet has at least one prepared interview answer.
 - Check that every high-frequency interview question maps back to a resume/project claim.
+- Treat every resume skill as a possible fundamentals or bagu-style question source.
+- If a candidate cannot explain the basic definition, principle, project use, or common failure mode behind a resume skill, mark the skill as `soften`, `move to familiar`, `remove`, or `learn first`.
+- Use `references/fundamentals-qa.md` when the user asks to generate fundamentals questions from the resume or to fix resume risks exposed by fundamentals drills.
 
 ## Quality Checklist
 
@@ -257,3 +260,4 @@ Before delivering resume review:
 - Original problems are explained before rewrite text.
 - No unsupported achievements, metrics, awards, or ownership were added.
 - Resume wording and interview narratives do not contradict each other.
+- Skills written on the resume have corresponding fundamentals questions or study actions when needed.

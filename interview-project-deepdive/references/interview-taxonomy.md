@@ -108,6 +108,26 @@ Example for a 3-year Java back-end candidate targeting big tech:
 - Observability: Which metrics, logs, traces, or tests prove the solution works?
 - Retrospection: If rebuilding today, what would you change and why?
 
+## Fundamentals / Bagu-Style Question Patterns
+
+Use `references/fundamentals-qa.md` when the user asks for fundamentals Q&A, bagu-style questions, common basics, 408-style basics, answer keys, or mock-interview variants.
+
+- Generate at least 10 fundamentals questions when requested; expand when multiple core technologies appear in the resume, project, or JD.
+- Map every question to a resume skill, project evidence source, JD requirement, mock-interview weakness, or clearly marked role-based suggestion.
+- Prefer high-frequency basics tied to the candidate's direction over unrelated textbook lists.
+- Include variants that can be used in mock interviews.
+
+Common patterns:
+
+- Definition: What is {concept}, and what problem does it solve?
+- Principle: How does {concept} work internally?
+- Project use: Where did this project use {concept}, and why was it appropriate?
+- Comparison: Compare {concept A} and {concept B}; when would you choose each?
+- Failure mode: What can go wrong with {technology}, and how would you troubleshoot it?
+- Edge case: What happens under concurrency, timeout, large data, invalid input, or dependency failure?
+- Framework mechanism: What does {framework} do behind the scenes?
+- Variant: If the interviewer changes {condition}, how should the answer change?
+
 ## Difficulty Labels
 
 | Label | Meaning | Expected Pass Rate |

@@ -8,6 +8,8 @@ When the user asks for a complete project analysis report, generate optional fil
 
 When the user asks for resume review, resume polishing, resume rewriting, pass-rate improvement, JD/target-role matching, or resume updates based on project/mock-interview evidence, generate optional files under `review/` using `references/resume-review.md`. These files are not part of the default 11-file preparation pack unless explicitly requested.
 
+When the user asks for technical fundamentals questions, bagu-style questions, common basics, 408-style basics, answer keys, or mock-interview variants, generate optional files `questions/fundamentals-questions.md` and `answers/fundamentals-q-and-a.md` using `references/fundamentals-qa.md`. These files are not part of the default 11-file preparation pack unless explicitly requested or included as an enhancement in a complete preparation pack.
+
 ## Workspace Structure
 
 Use `interview-prep-{yyyyMMdd-HHmm}/` as the workspace folder name.
@@ -52,7 +54,9 @@ Use `YYYY-MM-DD HH:mm` for human-readable timestamps inside files.
 | Understand project evidence and risks | `analysis/project-profile.md` |
 | Read the optional complete project report | `analysis/project-deep-analysis.md` |
 | Practice questions without answers | `questions/interview-questions.md` |
+| Practice optional fundamentals questions | `questions/fundamentals-questions.md` |
 | Study coached answers | `answers/full-q-and-a.md` |
+| Study optional fundamentals answers | `answers/fundamentals-q-and-a.md` |
 | Learn technical terms from basics | `answers/glossary.md` |
 | Connect project facts to principles | `answers/logic-chains.md` |
 | Review before interview | `review/quick-review-cards.md` |
@@ -179,6 +183,32 @@ Use `references/project-analysis-report.md` for the full structure. The report m
 - Terms and key concepts explained for zero-basics and normal developer readers.
 - Optional learning links when systematic study is needed.
 - Interview selling points, likely follow-ups, and safe answers.
+
+## Optional: questions/fundamentals-questions.md
+
+Generate this optional file only when the user asks for technical fundamentals questions, bagu-style questions, common basics, 408-style basics, or fundamentals coverage in a full preparation pack.
+
+Use `references/fundamentals-qa.md` for the full structure. The question set must include:
+
+- At least 10 questions by default.
+- More questions when the resume, project, or JD exposes more core technologies.
+- Question types such as definition, principle, project use, comparison, failure mode, edge case, framework/source mechanism, and variants.
+- Evidence source for each question: resume claim, code path, JD requirement, mock-interview weakness, or role-based suggestion.
+
+## Optional: answers/fundamentals-q-and-a.md
+
+Generate this optional file with `questions/fundamentals-questions.md`.
+
+Use `references/fundamentals-qa.md` for the full answer format. Each answer must include:
+
+- Short interview answer.
+- Deeper explanation.
+- Zero-basics explanation.
+- Project connection.
+- Common traps.
+- Follow-up variants.
+- Safe answer if unsure.
+- Evidence source.
 
 ## Optional: review/resume-review.md
 
